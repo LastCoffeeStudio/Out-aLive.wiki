@@ -1,4 +1,4 @@
-# Movement
+## Movement
 El juego está en un entorno 3D por lo que el personaje tiene puede rotar y desplazarse a lo largo de todos los ejes. Todos los movimientos y acciones que realiza el jugador están acompañados de animaciones asociadas a cada acción y transiciones entre ellas.
 
 (Poner imagen de los ejes de coordenadas del juego)
