@@ -1,0 +1,1 @@
+Juego de supervivencia y escape ambientado en un reality show donde el objetivo es salir de una sala sin ser derrotado, superando diferentes pruebas
