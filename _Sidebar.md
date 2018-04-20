@@ -8,6 +8,7 @@
   * Game Flow
   * Player
   * Enemies
+  * Weapons
   * Score system
   * Level design
   * Objects
