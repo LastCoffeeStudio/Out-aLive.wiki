@@ -1,13 +1,13 @@
-## Vision
-## Plot
+## [Vision](https://github.com/LastCoffeeStudio/ShowPT/wiki/Vision)
+## [Plot](https://github.com/LastCoffeeStudio/ShowPT/wiki/Plot)
 ## Gameplay
-* Description
+* [Description](https://github.com/LastCoffeeStudio/ShowPT/wiki/Gameplay-description)
 * Core
-  * Game Flow
-  * Player
-  * Enemies
-  * Weapons
-  * Score system
-  * Level design
-  * Objects
+  * [Game flow](https://github.com/LastCoffeeStudio/ShowPT/wiki/Game-flow)
+  * [Player](https://github.com/LastCoffeeStudio/ShowPT/wiki/Player)
+  * [Enemies](https://github.com/LastCoffeeStudio/ShowPT/wiki/Enemies)
+  * [Weapons](https://github.com/LastCoffeeStudio/ShowPT/wiki/Weapons)
+  * [Score system](https://github.com/LastCoffeeStudio/ShowPT/wiki/Score-system)
+  * [Level design](https://github.com/LastCoffeeStudio/ShowPT/wiki/Level-design)
+  * [Objects](https://github.com/LastCoffeeStudio/ShowPT/wiki/Objects)
 ## Graphical user interface
