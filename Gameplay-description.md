@@ -1,0 +1,3 @@
+Es un videojuego englobado en el género first person shooter (FPS) de ciencia ficción. El jugador puede obtener diversas armas con las que matar enemigos a través del recorrido del mapa a través de las diferentes etapas del nivel. Estas armas se obtienen en un punto de venta físico ubicado dentro del mapa. Tanto el jugador como los enemigos cuentan con un sistema de vida por puntos, este último podrá regenerar la vida a través del punto de venta. 
+
+El jugador se guiará por el objetivo actual marcado que se le indica durante el transcurso del nivel. Según se cumplan estos objetivos y cómo se realicen se otorgará una puntuación al jugador, basada en los "me gustas" y "no me gustas" de la audiencia ficticia del reality.
