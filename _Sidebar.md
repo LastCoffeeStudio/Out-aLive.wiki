@@ -1,7 +1,5 @@
 ## Vision
-
 ## Plot
-
 ## Gameplay
 * Description
 * Core
@@ -12,5 +10,4 @@
   * Score system
   * Level design
   * Objects
-
 ## Graphical user interface
