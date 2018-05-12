@@ -1,5 +1,5 @@
 ## Mouse / Keyboard
-![KeyboardMouse](https://github.com/LastCoffeeStudio/Out-aLive/blob/master/Wiki/keyboardMapping2.png)
+![KeyboardMouse](https://github.com/LastCoffeeStudio/Out-aLive/blob/master/Wiki/keyboardMapping3.png)
 
 1 - Switch weapon
 
