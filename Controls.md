@@ -1,5 +1,8 @@
+## Mouse / Keyboard
+
+
+## Controller
 ![Mando configuración](https://github.com/LastCoffeeStudio/Out-aLive/blob/master/Wiki/mando.bmp)
-# En partida
 
 1- Mover el crosshair
 
