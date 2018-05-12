@@ -14,4 +14,12 @@ Los Lil robots, son pequeños robots con forma de pelota que viven en manada. Ti
 La distancia máxima a la que detectan al jugador es de D metros. Son robots que hacen poco daño, en concreto D/E. 
 
 ## Waz
+Los Waz son robots gigantes y lentos. Disparan al jugador en cuanto lo detectan.
+
+Patrullan alrededor de ciertas zonas y tienen un rango de visión indicado con un láser verde. Siguen un camino predeterminado de ida y vuelta.
+
+Pueden detectar al jugador si éste hace ruido, le dispara o se pone delante de su rango de visión. Persiguen al jugador hasta que llegan a rango de disparo o, en caso de perderlo de vista, van hasta el último lugar donde lo hayan visto. Si lo pierden de vista, mira a su alrededor y vuelve a la zona de patrulla.
+
+Sus disparos tienen una velocidad de proyectil lenta y la frecuencia de disparo también es lenta. Infligen al jugador un daño alto.
+
 ## Serpent
