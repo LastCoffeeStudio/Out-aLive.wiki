@@ -23,41 +23,43 @@
 
 11 - Interact with resource machine
 
-12 - Aim
+12 - Pause
 
-13 - Switch weapon
+13 - Aim
 
-14 - Shoot
+14 - Switch weapon
+
+15 - Shoot
 
 ## Controller
 ![Mando configuración](https://github.com/LastCoffeeStudio/Out-aLive/blob/master/Wiki/mando.bmp)
 
-1- Mover el crosshair
+1 - Move crosshair
 
-2- 
+2 - Choose item in resource machine
 
-3 (mover) - Mover jugador
+3 - Move player
 
-3 (clic) -  Correr / Andar
+3 (Click) - Run
 
-4- 
+4 - 
 
-5- Cambiar objeto equipado a izquierda
+5 - Switch left weapon
 
-6- Zoom
+6 - Aim
 
-7- 
+7 - 
 
-8- Pause
+8 - Pause
 
-9- Utilizar objeto equipado
+9 - Shoot
 
-10- Cambiar objeto equipado a derecha
+10 - Switch right weapon
 
-A- Saltar
+A - Jump
 
-X- Recoger objetos / interactuar
+X - Interact
 
-Y- 
+Y - 
 
-B- 
+B - 
