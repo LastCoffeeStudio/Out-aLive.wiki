@@ -2,18 +2,31 @@
 ![KeyboardMouse](https://github.com/LastCoffeeStudio/Out-aLive/blob/master/Wiki/keyboardMapping2.png)
 
 1 - Switch weapon
+
 2 - Show info stats
+
 3 - Show game stadistics
+
 4 - Run (while pressed)
+
 5 - Movement
+
 6 - Crouch
+
 7 - Reload
+
 8 - Show game stadistics (Fixed)
+
 9 - Jump
+
 10 - Exit resource machine menu
+
 11 - Interact with resource machine
+
 12 - Aim
+
 13 - Switch weapon
+
 14 - Shoot
 
 ## Controller
