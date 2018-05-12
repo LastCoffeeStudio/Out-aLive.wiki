@@ -4,6 +4,7 @@
 * [Description](https://github.com/LastCoffeeStudio/ShowPT/wiki/Gameplay-description)
 * Core
   * [Game flow](https://github.com/LastCoffeeStudio/ShowPT/wiki/Game-flow)
+  * [Controls](https://github.com/LastCoffeeStudio/Out-aLive/wiki/Controls)
   * [Player](https://github.com/LastCoffeeStudio/ShowPT/wiki/Player)
   * [Enemies](https://github.com/LastCoffeeStudio/ShowPT/wiki/Enemies)
   * [Weapons](https://github.com/LastCoffeeStudio/ShowPT/wiki/Weapons)
