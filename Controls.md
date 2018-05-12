@@ -1,5 +1,5 @@
 ## Mouse / Keyboard
-
+![KeyboardMouse](https://github.com/LastCoffeeStudio/Out-aLive/blob/master/Wiki/keyboardMapping.png)
 
 ## Controller
 ![Mando configuración](https://github.com/LastCoffeeStudio/Out-aLive/blob/master/Wiki/mando.bmp)
