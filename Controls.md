@@ -15,7 +15,7 @@
 
 7 - Reload
 
-8 - Show game stadistics (Fixed)
+8 - Win (Debug)
 
 9 - Jump
 
