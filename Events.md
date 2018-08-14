@@ -40,7 +40,7 @@ Presentador: Pero que estas haciendo?! | seguridad! | No, no hagas eso!
 
 * A. El jugador destruye al jefe.
 
-Presentador: Y el jugador nyumero 0045 ha acabado el recorrido señoras y seño,s!
+Presentador: Y el jugador numero 245 ha acabado el recorrido señoras y señores!
 
 * B. Rompe la pared completamente
 
