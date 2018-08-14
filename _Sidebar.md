@@ -12,4 +12,5 @@
   * [Score system](https://github.com/LastCoffeeStudio/ShowPT/wiki/Score-system)
   * [Level design](https://github.com/LastCoffeeStudio/ShowPT/wiki/Level-design)
   * [Objects](https://github.com/LastCoffeeStudio/ShowPT/wiki/Objects)
+* [Events](https://github.com/LastCoffeeStudio/ShowPT/wiki/Events)
 ## Graphical user interface
