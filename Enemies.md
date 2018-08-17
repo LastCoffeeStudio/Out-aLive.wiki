@@ -34,7 +34,7 @@ El jefe tiene 2 fases que se repetirán a lo largo de la pelea:
 
 Existen dos estados de ataque:
 
-1. Rodar: esconde todos los elementos que tiene fuera de cada cara dejando solamente la "plataforma giratoria", utiliza este elemento para girar en la dirección del jugador y una vez hecho esto esconde esta plataforma dejando los lados vacíos, a continuación rodará 3 veces, una vez por cada cara en dirección al jugador.
+1. Rodar: esconde todos los elementos que tiene fuera de cada cara dejando solamente la "plataforma giratoria", utiliza este elemento para orientarse en la dirección del jugador y una vez hecho esto esconde esta plataforma dejando los lados vacíos, a continuación rodará 3 veces, una vez por cada cara en dirección al jugador.
 Toda esta secuencia la realizará 2 veces si es posible, por el tamaño del escenario puede que no lo sea.
 
 2. Brazos: Al final de cada secuencia de "rodar" el jefe relizará un ataque con los elementos brazos sacándolos por las 4 caras que quededen perpendiculares al suelo. El ataque consistirá en un movimiento de cada "brazo" en la dirección de la cara en la que esté, en caso de pegar contra la pared de leds, le hará daño (dejando un decal o alternativamenta una animación, cambio de color, etc), si es contra una roca solo dejará un decal sin hacer daño.
